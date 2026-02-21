@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Negi — Full Stack Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Clashgrotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div id="cur"></div>
+    <div id="cur2"></div>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="ld-terminal">
+            <div class="ld-topbar">
+                <div class="ld-dot"></div>
+                <div class="ld-dot"></div>
+                <div class="ld-dot"></div>
+                <div class="ld-title-bar">portfolio.exe — node v18.0.0</div>
+            </div>
+            <div class="ld-body" id="ld-body">
+                <div class="ld-line" style="animation-delay:.1s"><span class="prompt">$ </span><span class="cmd">node
+                        server.js</span></div>
+                <div class="ld-line" style="animation-delay:.6s"><span class="ok">✔</span> MongoDB connected on port
+                    <span class="val">27017</span></div>
+                <div class="ld-line" style="animation-delay:1.1s"><span class="ok">✔</span> Express server running on
+                    <span class="val">:3000</span></div>
+                <div class="ld-line" style="animation-delay:1.5s"><span class="ok">✔</span> React build served at <span
+                        class="val">/dist</span></div>
+                <div class="ld-line" style="animation-delay:1.9s"><span class="prompt">$ </span><span
+                        class="cmd">Loading
+                        portfolio<span class="ld-cursor"></span></span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">
+            <span class="prompt-sym">›</span>
+            abhishek_negi
+            <span class="blink"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta"><span>Hire Me ↗</span></a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-grid"></div>
+        <div class="hero-orb"></div>
+        <div class="hero-inner">
+            <div class="hero-badge">
+                <span class="badge-tab">Status</span>
+                <span class="badge-text"><span class="badge-live"></span>Open to Full-Time Roles · 2025</span>
+            </div>
+            <h1 class="hero-name" data-text="ABHISHEK NEGI">
+                <span class="fn">Abhishek</span>
+                <span class="ln">Negi</span>
+            </h1>
+            <div class="hero-stack">
+                <span class="stack-tag fe">React.js</span>
+                <span class="stack-tag fe">Next.js</span>
+                <span class="stack-sep">+</span>
+                <span class="stack-tag be">Node.js</span>
+                <span class="stack-tag be">Express</span>
+                <span class="stack-sep">+</span>
+                <span class="stack-tag db">MongoDB</span>
+                <span class="stack-tag db">REST APIs</span>
+            </div>
+            <p class="hero-sub">
+                Full Stack Developer building <span class="tw-wrap"><span class="tw" id="tw"></span></span>
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">View Projects ↗</a>
+                <a href="mailto:ajaynegi910@gmail.com" class="btn-secondary">Let's Talk →</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="hstat">
+                <div class="hstat-n" data-count="6">0+</div>
+                <div class="hstat-l">Projects Live</div>
+            </div>
+            <div class="hstat">
+                <div class="hstat-n">1yr</div>
+                <div class="hstat-l">Experience</div>
+            </div>
+            <div class="hstat">
+                <div class="hstat-n" data-count="4">0+</div>
+                <div class="hstat-l">Certs</div>
+            </div>
+        </div>
+        <div class="scroll-line-wrap">
+            <div class="s-line"></div>
+            <span class="s-txt">Scroll</span>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+        <div class="marquee">
+            <div class="mi">Full Stack Dev</div>
+            <div class="mi">React.js</div>
+            <div class="mi">Node.js</div>
+            <div class="mi">MongoDB</div>
+            <div class="mi">Express.js</div>
+            <div class="mi">Next.js</div>
+            <div class="mi">REST APIs</div>
+            <div class="mi">JWT Auth</div>
+            <div class="mi">MERN Stack</div>
+            <div class="mi">Git & GitHub</div>
+            <div class="mi">Full Stack Dev</div>
+            <div class="mi">React.js</div>
+            <div class="mi">Node.js</div>
+            <div class="mi">MongoDB</div>
+            <div class="mi">Express.js</div>
+            <div class="mi">Next.js</div>
+            <div class="mi">REST APIs</div>
+            <div class="mi">JWT Auth</div>
+            <div class="mi">MERN Stack</div>
+            <div class="mi">Git & GitHub</div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="section-inner">
+            <p class="s-tag rev">Who I Am</p>
+            <h2 class="s-title rev">Full Stack <span class="accent">Engineer</span></h2>
+            <div class="about-split">
+
+                <!-- Code block left -->
+                <div class="code-block rev-l d1">
+                    <div class="code-topbar">
+                        <div class="c-dot"></div>
+                        <div class="c-dot"></div>
+                        <div class="c-dot"></div>
+                        <div class="c-filename">developer.json</div>
+                    </div>
+                    <div class="code-body">
+                        <div class="code-line"><span class="ln">1</span><span class="pun">{</span></div>
+                        <div class="code-line"><span class="ln">2</span><span
+                                class="prop">&nbsp;&nbsp;"name"</span><span class="pun">: </span><span
+                                class="str">"Abhishek Negi"</span><span class="pun">,</span></div>
+                        <div class="code-line"><span class="ln">3</span><span
+                                class="prop">&nbsp;&nbsp;"role"</span><span class="pun">: </span><span class="str">"Full
+                                Stack Developer"</span><span class="pun">,</span></div>
+                        <div class="code-line"><span class="ln">4</span><span
+                                class="prop">&nbsp;&nbsp;"location"</span><span class="pun">: </span><span
+                                class="str">"Dehradun, India"</span><span class="pun">,</span></div>
+                        <div class="code-line"><span class="ln">5</span><span
+                                class="prop">&nbsp;&nbsp;"experience"</span><span class="pun">: </span><span
+                                class="str">"1+ year"</span><span class="pun">,</span></div>
+                        <div class="code-line"><span class="ln">6</span><span
+                                class="prop">&nbsp;&nbsp;"status"</span><span class="pun">: </span><span
+                                class="str">"open_to_work"</span><span class="pun">,</span></div>
+                        <div class="code-line"><span class="ln">7</span><span
+                                class="prop">&nbsp;&nbsp;"stack"</span><span class="pun">: {</span></div>
+                        <div class="code-line"><span class="ln">8</span><span
+                                class="prop">&nbsp;&nbsp;&nbsp;&nbsp;"frontend"</span><span class="pun">: [</span><span
+                                class="str">"React"</span><span class="pun">,</span><span
+                                class="str">"Next.js"</span><span class="pun">],</span></div>
+                        <div class="code-line"><span class="ln">9</span><span
+                                class="prop">&nbsp;&nbsp;&nbsp;&nbsp;"backend"</span><span class="pun">: [</span><span
+                                class="str">"Node.js"</span><span class="pun">,</span><span
+                                class="str">"Express"</span><span class="pun">],</span></div>
+                        <div class="code-line"><span class="ln">10</span><span
+                                class="prop">&nbsp;&nbsp;&nbsp;&nbsp;"database"</span><span class="pun">: [</span><span
+                                class="str">"MongoDB"</span><span class="pun">],</span></div>
+                        <div class="code-line"><span class="ln">11</span><span
+                                class="prop">&nbsp;&nbsp;&nbsp;&nbsp;"auth"</span><span class="pun">: [</span><span
+                                class="str">"JWT"</span><span class="pun">,</span><span class="str">"REST
+                                APIs"</span><span class="pun">]</span></div>
+                        <div class="code-line"><span class="ln">12</span><span class="pun">&nbsp;&nbsp;},</span></div>
+                        <div class="code-line"><span class="ln">13</span><span
+                                class="prop">&nbsp;&nbsp;"contact"</span><span class="pun">: </span><span
+                                class="str">"ajaynegi910@gmail.com"</span></div>
+                        <div class="code-line"><span class="ln">14</span><span class="pun">}</span></div>
+                    </div>
+                </div>
+
+                <!-- Info panels right -->
+                <div class="about-panels rev-r d2">
+                    <div class="about-panel">
+                        <div class="panel-label">// background</div>
+                        <div class="panel-title">Who I Am</div>
+                        <div class="panel-text">Full Stack Developer from Dehradun with 1+ year building
+                            production-grade web
+                            applications end-to-end. I own the full cycle — from database schema to pixel-perfect UI.
+                        </div>
+                    </div>
+                    <div class="about-panel">
+                        <div class="panel-label">// frontend</div>
+                        <div class="panel-title">Client Side</div>
+                        <div class="panel-text">I build fast, accessible, responsive UIs using React and Next.js.
+                            Component-driven,
+                            SSR/SSG ready, and optimized for Core Web Vitals.</div>
+                        <div class="panel-chips">
+                            <span class="pchip">React.js</span><span class="pchip">Next.js</span>
+                            <span class="pchip">JavaScript</span><span class="pchip">HTML5</span><span
+                                class="pchip">CSS3</span>
+                        </div>
+                    </div>
+                    <div class="about-panel">
+                        <div class="panel-label">// backend</div>
+                        <div class="panel-title">Server Side</div>
+                        <div class="panel-text">I architect secure REST APIs with Node.js & Express, implement JWT
+                            authentication,
+                            and design scalable MongoDB schemas.</div>
+                        <div class="panel-chips">
+                            <span class="pchip be">Node.js</span><span class="pchip be">Express.js</span>
+                            <span class="pchip be">JWT Auth</span><span class="pchip be">REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="about-panel">
+                        <div class="panel-label">// database</div>
+                        <div class="panel-title">Data Layer</div>
+                        <div class="panel-text">MongoDB for flexible document storage, optimized aggregation pipelines,
+                            and
+                            efficient indexing strategies that keep apps fast at scale.</div>
+                        <div class="panel-chips">
+                            <span class="pchip db">MongoDB</span><span class="pchip db">Mongoose</span>
+                            <span class="pchip db">Aggregation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="section arch-section" id="stack">
+        <div class="section-inner">
+            <p class="s-tag rev">How I Build</p>
+            <h2 class="s-title rev">Full Stack <span class="accent">Architecture</span></h2>
+            <p class="s-sub rev">Every project I ship touches all three layers — seamlessly connected.</p>
+            <div class="arch-diagram rev">
+                <div class="arch-layer fe">
+                    <div class="arch-layer::before"></div>
+                    <span class="arch-layer-icon">⚛️</span>
+                    <div class="arch-layer-label">Frontend</div>
+                    <div class="arch-layer-title">React / Next.js</div>
+                    <div class="arch-techs">
+                        <div class="arch-tech">React.js</div>
+                        <div class="arch-tech">Next.js (SSR/SSG)</div>
+                        <div class="arch-tech">JavaScript ES6+</div>
+                        <div class="arch-tech">HTML5 + CSS3</div>
+                        <div class="arch-tech">Responsive UI</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">
+                    <span>⇄</span>
+                    <span class="arch-arrow-txt">HTTP</span>
+                </div>
+                <div class="arch-layer be">
+                    <span class="arch-layer-icon">⚙️</span>
+                    <div class="arch-layer-label">Backend</div>
+                    <div class="arch-layer-title">Node / Express</div>
+                    <div class="arch-techs">
+                        <div class="arch-tech">Node.js</div>
+                        <div class="arch-tech">Express.js</div>
+                        <div class="arch-tech">REST API Design</div>
+                        <div class="arch-tech">JWT Auth</div>
+                        <div class="arch-tech">Middleware</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">
+                    <span>⇄</span>
+                    <span class="arch-arrow-txt">Mongoose</span>
+                </div>
+                <div class="arch-layer db">
+                    <span class="arch-layer-icon">🍃</span>
+                    <div class="arch-layer-label">Database</div>
+                    <div class="arch-layer-title">MongoDB</div>
+                    <div class="arch-techs">
+                        <div class="arch-tech">MongoDB Atlas</div>
+                        <div class="arch-tech">Mongoose ODM</div>
+                        <div class="arch-tech">Schema Design</div>
+                        <div class="arch-tech">Aggregation</div>
+                        <div class="arch-tech">Indexing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="section-inner">
+            <p class="s-tag rev">Work</p>
+            <h2 class="s-title rev">Selected <span class="accent">Projects</span></h2>
+            <p class="s-sub rev">End-to-end applications — frontend to database.</p>
+            <div class="proj-grid">
+
+                <!-- FEATURED -->
+                <div class="proj-card featured rev d1">
+                    <div>
+                        <div class="proj-meta">
+                            <span class="proj-num">01 · Featured</span>
+                            <span class="proj-year">2024</span>
+                        </div>
+                        <div class="proj-title">Smart Campus</div>
+                        <div class="proj-desc">Full-stack portal centralizing campus notices, timetables, events &
+                            services into a
+                            single digital hub. Built with MERN stack — JWT-secured REST API, MongoDB data modeling,
+                            React UI.</div>
+                        <div class="proj-tags">
+                            <span class="ptag">React.js</span><span class="ptag">Express.js</span>
+                            <span class="ptag">MongoDB</span><span class="ptag">JWT Auth</span><span class="ptag">REST
+                                API</span>
+                        </div>
+                        <a href="https://github.com/negiabhishek09/Smart-campus" target="_blank" class="proj-link">View
+                            on GitHub
+                            →</a>
+                    </div>
+                    <div class="proj-preview">
+                        <div class="preview-bar">
+                            <div class="preview-dot"></div>
+                            <div class="preview-dot"></div>
+                            <div class="preview-dot"></div>
+                        </div>
+                        <div class="preview-code">
+                            <div><span class="pk">const</span> <span class="pt">app</span> = <span
+                                    class="pk">express</span>()</div>
+                            <div><span class="pk">app</span>.<span class="pt">use</span>(<span
+                                    class="ps">'/api/auth'</span>,
+                                authRouter)</div>
+                            <div><span class="pk">app</span>.<span class="pt">use</span>(<span
+                                    class="ps">'/api/notices'</span>,
+                                noticeRouter)</div>
+                            <div><span class="pk">app</span>.<span class="pt">use</span>(<span
+                                    class="ps">'/api/events'</span>,
+                                eventRouter)</div>
+                            <div class="cmt">// JWT middleware protecting all routes</div>
+                            <div><span class="pk">mongoose</span>.<span class="pt">connect</span>(<span
+                                    class="po">process.env</span>.<span class="pt">MONGO_URI</span>)</div>
+                            <div>&nbsp;&nbsp;.<span class="pt">then</span>(() => <span class="ps">console</span>.<span
+                                    class="pt">log</span>(<span class="ps">'DB connected'</span>))</div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#" class="proj-card rev d2">
+                    <div class="proj-meta"><span class="proj-num">02</span><span class="proj-year">2024</span></div>
+                    <div class="proj-title">Lokvani — Cultural Hub</div>
+                    <div class="proj-desc">React platform showcasing regional culture and heritage. Component-driven
+                        design with
+                        MongoDB data layer and modern responsive UI.</div>
+                    <div class="proj-tags">
+                        <span class="ptag">React.js</span><span class="ptag">MongoDB</span><span
+                            class="ptag">JavaScript</span><span class="ptag">CSS3</span>
+                    </div>
+                    <div class="proj-link">View Project →</div>
+                </a>
+
+                <a href="#" class="proj-card rev d3">
+                    <div class="proj-meta"><span class="proj-num">03</span><span class="proj-year">2024</span></div>
+                    <div class="proj-title">GameHub</div>
+                    <div class="proj-desc">Dynamic gaming discovery platform with MERN architecture, interactive design,
+                        and
+                        immersive user experience.</div>
+                    <div class="proj-tags">
+                        <span class="ptag">React.js</span><span class="ptag">Express.js</span><span
+                            class="ptag">MongoDB</span>
+                    </div>
+                    <div class="proj-link">View Project →</div>
+                </a>
+
+                <a href="https://github.com/negiabhishek09/Travelling--web" target="_blank" class="proj-card rev d4">
+                    <div class="proj-meta"><span class="proj-num">04</span><span class="proj-year">2023</span></div>
+                    <div class="proj-title">Travelling Web</div>
+                    <div class="proj-desc">Responsive travel destination website with curated guides, service listings,
+                        and a
+                        clean UI focused on exploration.</div>
+                    <div class="proj-tags">
+                        <span class="ptag">HTML5</span><span class="ptag">CSS3</span><span
+                            class="ptag">JavaScript</span>
+                    </div>
+                    <div class="proj-link">View on GitHub →</div>
+                </a>
+
+                <a href="https://github.com/negiabhishek09/Restaurant" target="_blank" class="proj-card rev d5"
+                    style="grid-column:span 2">
+                    <div class="proj-meta"><span class="proj-num">05</span><span class="proj-year">2023</span></div>
+                    <div class="proj-title">NEGI'S Restaurant</div>
+                    <div class="proj-desc">Responsive restaurant website — menu, location, table reservation interface.
+                        Clean and
+                        conversion-focused design.</div>
+                    <div class="proj-tags">
+                        <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span>
+                    </div>
+                    <div class="proj-link">View on GitHub →</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+        <div class="section-inner">
+            <p class="s-tag rev">Proficiency</p>
+            <h2 class="s-title rev">Skill <span class="accent">Levels</span></h2>
+            <div class="skills-layout rev" id="sg">
+                <div class="skill-panel">
+                    <div class="sp-header">
+                        <span class="sp-icon">⚛️</span>
+                        <span class="sp-title fe">Frontend</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">React.js</span><span
+                                class="skill-pct">90%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar fe-bar" data-w=".90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Next.js</span><span
+                                class="skill-pct">80%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar fe-bar" data-w=".80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">JavaScript</span><span
+                                class="skill-pct">88%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar fe-bar" data-w=".88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">HTML5 & CSS3</span><span
+                                class="skill-pct">95%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar fe-bar" data-w=".95"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel">
+                    <div class="sp-header">
+                        <span class="sp-icon">⚙️</span>
+                        <span class="sp-title be">Backend</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Node.js</span><span
+                                class="skill-pct be">85%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar be-bar" data-w=".85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Express.js</span><span
+                                class="skill-pct be">85%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-bar be-bar" data-w=".85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">REST API Design</span><span
+                                class="skill-pct be">83%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-bar be-bar" data-w=".83"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">JWT Auth</span><span
+                                class="skill-pct be">80%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar be-bar" data-w=".80"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel">
+                    <div class="sp-header">
+                        <span class="sp-icon">🛠️</span>
+                        <span class="sp-title tools">Database & Tools</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">MongoDB</span><span
+                                class="skill-pct db">82%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar db-bar" data-w=".82"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Mongoose ODM</span><span
+                                class="skill-pct db">80%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-bar db-bar" data-w=".80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Git & GitHub</span><span
+                                class="skill-pct db">82%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-bar db-bar" data-w=".82"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-head"><span class="skill-name">Postman / API Testing</span><span
+                                class="skill-pct db">78%</span></div>
+                        <div class="skill-track">
+                            <div class="skill-bar db-bar" data-w=".78"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTS -->
+    <section class="section" id="certs">
+        <div class="section-inner">
+            <p class="s-tag rev">Credentials</p>
+            <h2 class="s-title rev">Certifications</h2>
+            <div class="certs-grid rev">
+                <div class="cert-card">
+                    <div class="cert-org">Government of India · IITs & IISc</div>
+                    <div class="cert-title">NPTEL Certification</div>
+                    <p class="cert-desc">Advanced coursework from the National Programme on Technology Enhanced Learning
+                        —
+                        delivered by faculty from IITs and IISc.</p>
+                    <div class="cert-badge">VERIFIED</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-org">GeeksForGeeks</div>
+                    <div class="cert-title">Git — Skill Up</div>
+                    <p class="cert-desc">Version control mastery: branching, merging, rebasing, and GitHub collaboration
+                        workflows
+                        for professional development teams.</p>
+                    <div class="cert-badge">CERTIFIED</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-org">Develapthon × DBUU · National Level</div>
+                    <div class="cert-title">Hackathon Participant</div>
+                    <p class="cert-desc">Built and deployed a full-stack web application in a competitive national
+                        hackathon —
+                        collaborating under tight deadlines.</p>
+                    <div class="cert-badge">COMPETED</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-org">Community Outreach Program</div>
+                    <div class="cert-title">Social Internship</div>
+                    <p class="cert-desc">Community engagement and outreach program at Junior High School level in
+                        Uttarakhand —
+                        demonstrating teamwork and leadership.</p>
+                    <div class="cert-badge">COMPLETED</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+        <div class="section-inner">
+            <p class="s-tag rev">Connect</p>
+            <h2 class="s-title rev">Let's <span class="accent">Build</span> Together</h2>
+            <div class="contact-layout rev">
+                <div class="contact-left">
+                    <div>
+                        <p style="font-size:.92rem;color:var(--muted);line-height:1.8;margin-bottom:1.5rem">
+                            Looking for a Full Stack Developer who can own the whole product? I'm available for
+                            full-time roles,
+                            freelance projects, and exciting collaborations. I respond within 24 hours.
+                        </p>
+                    </div>
+                    <div class="contact-info-block">
+                        <div class="cib-label">// location</div>
+                        <div class="cib-val">Patel Nagar, Dehradun, Uttarakhand, India</div>
+                    </div>
+                    <div class="contact-info-block">
+                        <div class="cib-label">// email</div>
+                        <div class="cib-val"><a href="mailto:ajaynegi910@gmail.com">ajaynegi910@gmail.com</a></div>
+                    </div>
+                    <div class="contact-info-block">
+                        <div class="cib-label">// availability</div>
+                        <div class="cib-val" style="color:var(--teal)">● Open to Full-Time & Freelance · 2025</div>
+                    </div>
+                    <div class="social-row">
+                        <a href="https://github.com/negiabhishek09" target="_blank" class="soc">⌥ GitHub</a>
+                        <a href="https://www.linkedin.com/in/abhishek-negi-92b275263/" target="_blank" class="soc">in
+                            LinkedIn</a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form" onsubmit="handleSend(event)">
+                        <div class="f-group"><label class="f-label">// your_name</label><input class="f-input"
+                                type="text" placeholder="abc" required></div>
+                        <div class="f-group"><label class="f-label">// email_address</label><input class="f-input"
+                                type="email" placeholder="" required></div>
+                        <div class="f-group"><label class="f-label">// subject</label><input class="f-input" type="text"
+                                placeholder="Job Offer / Project Inquiry"></div>
+                        <div class="f-group"><label class="f-label">// message</label><textarea class="f-textarea"
+                                placeholder="Tell me about the role or project..." required></textarea></div>
+                        <button type="submit" class="f-submit" id="sbtn"><span id="sbtn-txt">$ send_message.sh
+                                ↗</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-l">© 2025 Abhishek Negi · Full Stack Developer · Dehradun, India</div>
+        <div class="footer-r">Built with <span>React + Node + MongoDB</span> mindset</div>
+    </footer>
+
+
+
+
+
+
+
+
+<script src="Port.js"></script>
+</body>
+
+</html>
